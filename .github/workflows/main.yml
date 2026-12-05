@@ -1,6 +1,0 @@
-Run set -e
-AppGuardBypass.m:25:9: fatal error: 'sys/ptrace.h' file not found
-   25 | #import <sys/ptrace.h>
-      |         ^~~~~~~~~~~~~~
-1 error generated.
-Error: Process completed with exit code 1.
